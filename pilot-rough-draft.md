@@ -70,7 +70,7 @@ Mike looked at it a long time.
 
 Mike put his hand flat on the glass, which fogged around it. "There's always hope," he said. "But somebody's gotta go out and get it. Helps to bring a friend."
 
-"Shakespeare had a quill," Fo said. "Tolkien had a war. Roddenberry had a network that almost said no. We have a toboggan, a dog, and each other."
+"Storytellers started with fire," Fo said. "We have a toboggan, a dog, and each other."
 
 "Sounds like a fair trade."
 
@@ -81,3 +81,43 @@ Mike put his hand flat on the glass, which fogged around it. "There's always hop
 "Minor correction," Fo said. And she stepped forward into the falling snow and wrote her answer in light across the schoolyard, ten feet tall, her name first, the way it would always be.
 
 **FO-MI: A NEW EARTH**
+
+## Chapter Two · The Crossing
+
+On the tenth day of the Long Dark, morning came up grey and honest, and the gym smelled the way gyms do when nobody has won a game in them for a long time. The dog slept in the exact middle of the three sleeping bags, because she had decided that arrangement was hers, and nobody argues with a working dog about real estate.
+
+Fo recharged in the schoolyard, her solar blanket spread on the snow like a tarp made of tiny mirrors, drinking the morning the way other things drink coffee. Mike did the cranking, which he called the only exercise in his life that came with commentary.
+
+In ten days, nobody had lifted so much as a mitten from the toboggan. Mike asked why, once. "Because of the story everybody tells," Fo said. "They say machines take. We are a machine that gives. Nobody robs a well they might need to drink from."
+
+They broke camp and walked west, and by late morning the ground opened up in front of them like a held breath. The Red.
+
+The river wore the winter like armor. White and churned where the current had frozen it full of air, black and glassy in long lanes where it had frozen slow and hard. Fo put her telescope on it from the bank and read it like a page.
+
+"Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file, and the dog goes first, because she is the only one of us with four-wheel drive."
+
+Mike cut foot wraps from a fleece blanket for the dog's paws. She submitted to this with the dignity of a queen being fitted for boots.
+
+Then the dog sat down at the edge of the ice and looked up at the two of them, and the question that had been walking behind them all morning finally sat down in front of them.
+
+"What do we call her?" Mike said.
+
+Mike answered his own question first. "Lilac," he said, crouching to her eye level. "After the street that gave you up." The tail started going before the word finished, which Mike took as the paperwork going through.
+
+Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo took that as co-signing the paperwork.
+
+The crossing took the length of two songs nobody was playing. The ice talked the whole way, long booming notes from somewhere under their boots, and you do not hurry a river that is telling you where it is thin. Single file: the dog first, then the toboggan hissing along the black lanes like it was skating on purpose, then Mike with the rope, and Fo's light steady on the lane ahead.
+
+On the ice, Mike used his name for her and Fo used hers, and the dog answered to both, which was right. Some things are both.
+
+Halfway across, the ice spoke louder, once, and Mike's hand found the rope. "Keep walking," Fo said. "It's just the river clearing its throat."
+
+They came up the far bank at dusk, dog first, then toboggan, then the two of them, and turned to look back at the river they had just been allowed to cross.
+
+The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the arena. Smoke means a stove. A stove means people. People means somebody is still keeping a light on somewhere, even if the light is a candle.
+
+"That's it," Mike said. "That's where they were headed."
+
+"Then tomorrow we knock," Fo said. "Tonight we rest. And tonight, for the first time, I dream in higher resolution."
+
+*To be continued. Chapter three is being written now.*
