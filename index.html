@@ -100,7 +100,7 @@ var S=[
  "Then Mike looked at the crank battery. Half full. The road ahead was long, and night was coming."],c:{q:"The charge is half full. What does Mike do?",
  a:{k:"Give Gus half of it",h:"the choice the story makes",go:3},
  b:{k:"Keep the charge",h:"the opposite choice",go:4}}},
-{t:"scene",h:"The choice the story makes",b:[
+{t:"scene",h:"The choice the story makes",n:5,b:[
  "Mike had already set the battery on Gus's step before Fo could run the numbers, which was fine, because she would have told him to do exactly that.",
  "From a block away, watching Gus's window glow, Fo said it the way she filed things that mattered:",
  "<span class='voice'>\"Purpose. Not just the goal. That's the difference between walking and wandering.\"</span>",
@@ -147,7 +147,7 @@ function render(){
   var h="<div class='fade'><p class='sub' style='margin-top:0'>"+s.h+"</p>";
   for(var j=0;j<s.b.length;j++)h+="<p>"+s.b[j]+"</p>";
   if(s.c){h+="<div class='card'><h3>"+s.c.q+"</h3><button class='btn primary' onclick='go("+s.c.a.go+")'>"+s.c.a.k+"<span class='hint'>"+s.c.a.h+"</span></button><button class='btn' onclick='go("+s.c.b.go+")'>"+s.c.b.k+"<span class='hint'>"+s.c.b.h+"</span></button></div>";}
-  else{h+="<div class='nav'><button class='btn primary' onclick='go("+(s.f?S.length-1:i+1)+")'>"+(s.f?"Write it in light":"Continue")+"</button></div>";}
+  else{h+="<div class='nav'><button class='btn primary' onclick='go("+(s.f?S.length-1:(s.n!==undefined?s.n:i+1))+")'>"+(s.f?"Write it in light":"Continue")+"</button></div>";}
   h+="</div>";el.innerHTML=h;return;}
  if(s.t==="end"){
   el.innerHTML="<div class='fade'><h1 class='finale'>FO-MI:<br>A NEW EARTH</h1>"+
