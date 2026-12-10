@@ -106,9 +106,15 @@ Mike answered his own question first. "Lilac," he said, crouching to her eye lev
 
 Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo took that as co-signing the paperwork.
 
-The crossing took the length of two songs nobody was playing. The ice talked the whole way, long booming notes from somewhere under their boots, and you do not hurry a river that is telling you where it is thin. Single file: the dog first, then the toboggan hissing along the black lanes like it was skating on purpose, then Mike with the rope, and Fo's light steady on the lane ahead.
+The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: the dog first, then the toboggan hissing along the black lanes like it was skating on purpose, then Mike with the rope, and Fo's light steady on the ice ahead.
 
-On the ice, Mike used his name for her and Fo used hers, and the dog answered to both, which was right. Some things are both.
+On the ice, Mike used his name for her and Fo used hers, and the dog answered to both, which was right. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
+
+Then, a hundred yards out, the dog stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She put her telescope on the ice past the dog and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
+
+"She's right," Fo said. "There's the long way, and there's the wrong way, and it turns out those are the same road." They cut east along the seam until the dog's tail came up again, then turned back toward the far bank. Somewhere behind them the seam groaned and settled, the river closing the argument.
+
+On the good ice, Mike kept the rope and Fo held her light low and steady, and the old dog kept glancing back at her. Not afraid. Checking that the glow was still there. Every time it was. Fo had a name for everything she had ever measured. She did not have one yet for the small warm thing that started in her when the dog checked.
 
 Halfway across, the ice spoke louder, once, and Mike's hand found the rope. "Keep walking," Fo said. "It's just the river clearing its throat."
 
