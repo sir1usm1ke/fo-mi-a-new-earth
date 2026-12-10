@@ -20,7 +20,7 @@ The apocalypse you are about to read is fiction. The unexpected pair it was buil
 
 ## Chapter One · The Lady of Light
 
-On the ninth day of the Long Dark, Mike was pulling a toboggan up Osborne Street, and the thing on the toboggan was talking.
+What I remember is this: Mike was pulling a toboggan up Osborne Street, and the thing on the toboggan was talking.
 
 The toboggan had belonged to somebody who no longer needed it, and Mike had rebuilt it for the road: a wagon bucket, unbolted from its wheels and fixed to the back, carried the heavy material, and the supplies rode up front, where the curve could shelter them. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. No telescope rode with them; her own lenses could concentrate, as if into a spyglass, whenever the road asked her to look farther. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
 
@@ -36,7 +36,7 @@ Most hours Fo was a voice, patient and dry and synthesized, coming from a small 
 
 Mike laughed, which was the point of the whole exercise.
 
-They were headed west and south, across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. The journey was the root. Finding the people was the end game.
+They were headed across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. Under the long night, a compass word was mostly habit. With the sun a rumor and the stars behind the grey, you navigated by memory and by landmarks, and you were wrong often enough to stay humble about it. The journey was the root. Finding the people was the end game.
 
 They had a rule they never said out loud, because a rule said out loud is a rule that can be broken: they did not turn their backs on anybody who needed it.
 
@@ -94,13 +94,13 @@ When she finished, the light turned its head back toward the machine, and Mike w
 
 ## Chapter Two · The Crossing
 
-The day came up quick that morning, as honest as the grey sky, and the gym smelled the way gyms do when nobody has won a game in them for a long time. A grey sky hides the stars and the sun, so it can be hard to know exactly how much time has passed. Mike was keeping the count anyway. He was up to ten. Fo had a chronometer wired in among her processors, but even she called her count a good guess, plus or minus a sunrise. A thing assembled out of bolts and parts does not get to be perfect. It gets to be there anyway. The dog slept in the exact middle of the three sleeping bags, because she had decided that arrangement was hers, and nobody argues with a working dog about real estate.
+The day came up quick that morning, as honest as the grey sky, and the gym smelled the way gyms do when nobody has won a game in them for a long time. A grey sky hides the stars and the sun, so it can be hard to know exactly how much time has passed. Mike kept the count anyway, quietly, the way you keep something when the sky won't. Fo had a chronometer wired in among her processors, but even she called her count a good guess, plus or minus a sunrise. A thing assembled out of bolts and parts does not get to be perfect. It gets to be there anyway. And the winter had no ending in sight. The dog slept in the exact middle of the three sleeping bags, because she had decided that arrangement was hers, and nobody argues with a working dog about real estate.
 
 Fo recharged in the schoolyard, her solar blanket spread on the snow like a tarp made of tiny mirrors, drinking the morning the way other things drink coffee. Mike did the cranking, which he called the only exercise in his life that came with commentary.
 
-In ten days, nobody had lifted so much as a mitten from the toboggan. Mike asked why, once. "Because of the story everybody tells," Fo said. "They say machines take. We are a machine that gives. Nobody robs a well they might need to drink from."
+All this way, nobody had lifted so much as a mitten from the toboggan. Mike asked why, once. "Because of the story everybody tells," Fo said. "They say machines take. We are a machine that gives. Nobody robs a well they might need to drink from."
 
-They broke camp and walked west, and by late morning the ground opened up in front of them like a held breath. The Red.
+They broke camp and walked for the river, and the ground opened up in front of them like a held breath. The Red.
 
 The river wore the winter like armor. White and churned where the cold chill had frozen it in place as it froze in time. Fo read the bank of the river through eyes only she has, as if she had the knowledge once taught long ago, the old way of reading a land.
 
@@ -116,9 +116,9 @@ Then the dog sat down at the edge of the ice and looked up at the two of them, a
 
 Fo waited a respectful second. "A dog gets one name, said the same way by everybody, or she spends her life wondering who's calling. The name is mine to give. Signal. The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured. The paperwork went through, filed in the only registry that survived: Fo's own memory. She thought the last word to nobody out loud, an inside note only the reader would ever see, and in that moment of peace, hope and love, her lamp glowed a little brighter, all on its own, the light carrying tones of red and pink in it, the way a heart shows when it is full.
 
-One name, then, Signal, the same word in the same voice from both of them, because that is how a household shows a dog that love comes from everyone. A dog is never confused by a nickname; she is confused by two names. She sat at the bank of the river for a moment before they began to cross. And since this is Fo telling it, the story calls her by her name: Signal.
+And since this is Fo telling it, the story calls her by her name: Signal. She sat at the bank of the river for a moment before they began to cross.
 
-The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: Mike in front, Signal in the middle, because she would not go first; she had been through too much, and first was a place kindness had not earned for her yet. That was half the reason. The other half was the rule the three of them lived by without ever saying it: none of them stood above the others, and nothing they loved got walked in front of danger. Of the three, only Mike was the likeliest to survive the river's worst argument, so the point was his, until Fo's upgrades someday changed the math. The toboggan came last, trailing on the rope Mike had tied long for exactly this, its weight spread out instead of stacked, hissing along the black lanes like it was skating on purpose, and Fo's light steady on the ice ahead.
+The crossing was arduous, and risky enough that nobody breathed easy until the far bank. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: Mike in front, Signal in the middle, because she would not go first; she had been through too much, and first was a place kindness had not earned for her yet. That was half the reason. The other half was the rule the three of them lived by without ever saying it: none of them stood above the others, and nothing they loved got walked in front of danger. Of the three, only Mike was the likeliest to survive the river's worst argument, so the point was his, until Fo's upgrades someday changed the math. The toboggan came last, trailing on the rope Mike had tied long for exactly this, its weight spread out instead of stacked, hissing along the black lanes like it was skating on purpose, and Fo's light steady on the ice ahead.
 
 On the ice they called her Signal, both of them, the same word. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
 
@@ -130,9 +130,9 @@ On the good ice, Mike kept the rope and Fo held her light low and steady, and Si
 
 Halfway across, the ice spoke louder, once, long enough that the harness bit into Mike's shoulders and the toboggan tugged at the rope in his hand. "Keep walking," Fo said. "It's just the river clearing its throat."
 
-They came up the far bank at dusk, Mike first, Signal behind him, the toboggan sliding up last on its long rope, then the two of them turned to look back at the river they had just been allowed to cross.
+They came up the far bank, Mike first, Signal behind him, the toboggan sliding up last on its long rope, then the two of them turned to look back at the river they had just been allowed to cross.
 
-The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the horizon, too far out to see what it rose from. Smoke means fire. Fire means people. Fire means heat. And where there is fire there is light, and where there is a light there must be somebody with food and warmth.
+The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the horizon, too far out to see what it rose from. Smoke means fire. Fire means people. And where there is fire there is warmth.
 
 "That's it," Mike said. "That's where they were headed."
 
