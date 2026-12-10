@@ -56,9 +56,13 @@ It was on Lilac Street, under a porch collapsed at one corner like a cake carrie
 
 The dog was not Marley. Marley was a couple of years gone, thirteen years of the best dog, and the grief of that sat on his heart like a weight: he was always mourning his four-legged best friend. But the dog walked up and put her whole weight against his boot, and he stood there with his hand on her head for a long time, and Fo, who could measure almost anything, knew better than to try to measure that weight. It held too deeply on Mike.
 
-"She wasn't Marley," Fo said quietly when they started walking again, the dog now trotting the exact middle between them like she had held that position her whole life. "And she was."
+Fo thought to herself, and would write it down later: she wasn't Marley. And she was. Some things are both, and some things you don't say out loud, because saying them can make them smaller.
 
-"Yeah," Mike said. "Some things are both."
+Mike gulped around the lump the sadness left in his throat, and gave his voice a second to come back. Then he crouched, laid his hand flat against the trembling ribs, and said, quiet, the way you talk to something that has been hurting a long time: "I'm so sorry, pup. You must be so tired, and so cold."
+
+The dog leaned into his palm like she had been waiting all winter for exactly that.
+
+Fo didn't say anything at all. She dimmed her glow down to a hearth-warm shade and let it rest on the both of them, which was her way of holding on.
 
 They slept that night in the gym of a school whose name had worn off the sign, three sleeping bags' worth of gear for two of them and a dog. The battery was low, so Fo spent her light carefully. Last thing, before the crank and the dark, she asked Mike to stand at the frosted window. Then he reached into everything he had gathered that day, the old man's laugh, the wire spliced in the cold, the exact color of dusk on the river ice, a grey muzzle pressed to a boot, and she threw it against the glass as one picture. Her first. Made of light and borrowed hours.
 
@@ -72,11 +76,11 @@ Mike put his hand flat on the glass, which fogged around it. "There's always hop
 
 "Storytellers started with fire," Fo said. "We have a toboggan, a dog, and each other."
 
-"Sounds like a fair trade."
+"Sounds like a fair trade," Mike said.
 
 "Mike. One more thing. The story of us, if it's ever told. What should it be called?"
 
-"You're the writer."
+"You're the writer," Mike said.
 
 "Minor correction," Fo said. And she stepped forward into the falling snow and wrote her answer in light across the schoolyard, ten feet tall, her name first, the way it would always be.
 
