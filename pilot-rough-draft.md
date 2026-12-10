@@ -104,9 +104,11 @@ They broke camp and walked west, and by late morning the ground opened up in fro
 
 The river wore the winter like armor. White and churned where the cold chill had frozen it in place as it froze in time, black and glassy in long lanes where it had frozen slow and hard. Fo read the bank of the river as if she were a tracker trained by our almost forgotten ancestors and keepers of the land.
 
-"Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file, and the dog goes first, because she is the only one of us with four-wheel drive."
+"Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file. Mike leads, the dog walks between him and the toboggan, and the rope stays long."
 
-Mike cut foot wraps from a fleece blanket for the dog's paws. She submitted to this with the dignity of a queen being fitted for boots.
+Mike cut foot wraps from the cleanest fleece he had, and pieces of cotton, and wrapped them around the dog's paws. She balked at first, the way she balked at anything that reached toward her. Then she put her paw into his hands and let him work.
+
+She looked up at him with eyes full of hope and thanks, and put out the next foot gracefully, one by one, gently snuggling her face against his arm as he went. When it was done she put her face against his face, thanks and love, as if a queen had finally found her King.
 
 Then the dog sat down at the edge of the ice and looked up at the two of them, and the question that had been walking behind them all morning finally sat down in front of them.
 
@@ -114,21 +116,21 @@ Then the dog sat down at the edge of the ice and looked up at the two of them, a
 
 Mike answered his own question first. "Lilac," he said, crouching to her eye level. "After the street that gave you up." The tail started going before the word finished, which Mike took as the paperwork going through.
 
-Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured.
+Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured. The paperwork went through, filed in the only registry that survived: Fo's own memory. She sat at the bank of the river for a moment before they began to cross. And since this is Fo telling it, the story calls her by Fo's name for her: Signal.
 
-The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: the dog first, then the toboggan hissing along the black lanes like it was skating on purpose, then Mike with the rope, and Fo's light steady on the ice ahead.
+The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: Mike in front, Signal in the middle, because she would not go first; she had been through too much, and first was a place kindness had not earned for her yet. The toboggan came last, trailing on the rope Mike had tied long for exactly this, its weight spread out instead of stacked, hissing along the black lanes like it was skating on purpose, and Fo's light steady on the ice ahead.
 
-On the ice, Mike used his name for her and Fo used hers, and the dog answered to both, which was right. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
+On the ice, Mike used his name for her and Fo used hers, and she answered to both, which was right. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
 
-Then, a hundred yards out, the dog stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She gathered her own lenses as if into a spyglass on the ice past the dog and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
+Then, a hundred yards out, Signal stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She gathered her own lenses as if into a spyglass on the ice past Signal and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
 
-"She's right," Fo said. "There's the long way, and there's the wrong way, and it turns out those are the same road." They cut east along the seam until the dog's tail came up again, then turned back toward the far bank. Somewhere behind them the seam groaned and settled, the river closing the argument.
+"She's right," Fo said. "There's the long way, and there's the wrong way, and it turns out those are the same road." They cut east along the seam until Signal's tail came up again, then turned back toward the far bank. Somewhere behind them the seam groaned and settled, the river closing the argument.
 
-On the good ice, Mike kept the rope and Fo held her light low and steady, and the old dog kept glancing back at her. Not afraid. Checking that the glow was still there. Every time it was. Fo had a name for everything she had ever measured. She did not have one yet for the small warm thing that started in her when the dog checked.
+On the good ice, Mike kept the rope and Fo held her light low and steady, and Signal kept glancing back at her. Not afraid. Checking that the glow was still there. Every time it was. Fo had a name for everything she had ever measured. She did not have one yet for the small warm thing that started in her when the dog checked.
 
 Halfway across, the ice spoke louder, once, long enough that the harness bit into Mike's shoulders and the toboggan tugged at the rope in his hand. "Keep walking," Fo said. "It's just the river clearing its throat."
 
-They came up the far bank at dusk, dog first, then toboggan, then the two of them, and turned to look back at the river they had just been allowed to cross.
+They came up the far bank at dusk, Mike first, Signal behind him, the toboggan sliding up last on its long rope, then the two of them turned to look back at the river they had just been allowed to cross.
 
 The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the arena. Smoke means a stove. A stove means people. People means somebody is still keeping a light on somewhere, even if the light is a candle.
 
