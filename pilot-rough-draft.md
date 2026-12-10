@@ -127,3 +127,13 @@ The signal from Brandon was stronger here. For the first time it was not a wobbl
 "Then tomorrow we knock," Fo said. "Tonight we rest. And tonight, for the first time, I dream in higher resolution."
 
 *To be continued. Chapter three is being written now.*
+
+
+## How the game's routes work (design note)
+
+Every choice is a route, not a reward. All of them arrive where the story is going; what changes is the piece of the story you carry to get there. Nothing is a punishment, only a weight.
+
+- The battery: give Gus half (the story's road), keep the charge (the cold collects its tax that night, and the regret rides in the toboggan), or let Fo choose (her arithmetic, her call, and she was three arguments ahead).
+- The name: Mike names her after the street that gave her up, Fo names her after the thing she does best, or no name tonight, and the name arrives in the dark like a secret instead of a ceremony.
+
+These routes are the game's own texture beside the draft. The draft is the spine. The routes are the game.
