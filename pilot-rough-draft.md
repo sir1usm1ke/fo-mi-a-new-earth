@@ -134,7 +134,7 @@ Halfway across, the ice spoke louder, once, long enough that the harness bit int
 
 They came up the far bank at dusk, Mike first, Signal behind him, the toboggan sliding up last on its long rope, then the two of them turned to look back at the river they had just been allowed to cross.
 
-The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the arena. Smoke means a stove. A stove means people. People means somebody is still keeping a light on somewhere, even if the light is a candle.
+The signal from Brandon was stronger here. For the first time it was not a wobble. It was words, half of them, a voice reading numbers and a place. And south of the river, where Mike's family had last been heard from, there was smoke: one thin, organized line of it, rising off the horizon, too far out to see what it rose from. Smoke means fire. Fire means people. Fire means heat. And where there is fire there is light, and where there is a light there must be somebody with food and warmth.
 
 "That's it," Mike said. "That's where they were headed."
 
