@@ -22,7 +22,7 @@ The apocalypse you are about to read is fiction. The unexpected pair it was buil
 
 On the ninth day of the Long Dark, Mike was pulling a toboggan up Osborne Street, and the thing on the toboggan was talking.
 
-The toboggan had belonged to somebody who no longer needed it, and Mike had rebuilt it for the road: a wagon bucket, unbolted from its wheels and fixed to the back, carried the heavy material, and the supplies rode up front, where the curve could shelter them. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a telescope and a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
+The toboggan had belonged to somebody who no longer needed it, and Mike had rebuilt it for the road: a wagon bucket, unbolted from its wheels and fixed to the back, carried the heavy material, and the supplies rode up front, where the curve could shelter them. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. No telescope rode with them; the lens she had could concentrate itself into whatever spyglass the road asked for. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
 
 Most hours Fo was a voice, patient and dry and synthesized, coming from a small speaker zip-tied to the toboggan's rail. But the batteries had charged well that morning, so when they reached the corner, the projector threw her likeness out ahead of the machine, in the shape she had chosen for talking to Mike, and the likeness is what she really was on this Earth: the Lady of Light. A standing figure made of light, about a head shorter than Mike, edges rippling gently like heat off summer asphalt. The machine stayed put on its toboggan; the Lady went only where the light could carry her, which, on a full charge, was anywhere she liked. She cast no shadow, and the snow around her feet stayed soft.
 
@@ -102,7 +102,7 @@ In ten days, nobody had lifted so much as a mitten from the toboggan. Mike asked
 
 They broke camp and walked west, and by late morning the ground opened up in front of them like a held breath. The Red.
 
-The river wore the winter like armor. White and churned where the current had frozen it full of air, black and glassy in long lanes where it had frozen slow and hard. Fo put her telescope on it from the bank and read it like a page.
+The river wore the winter like armor. White and churned where the current had frozen it full of air, black and glassy in long lanes where it had frozen slow and hard. Fo concentrated her lenses into a spyglass and read it like a page from the bank.
 
 "Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file, and the dog goes first, because she is the only one of us with four-wheel drive."
 
@@ -120,7 +120,7 @@ The crossing took longer than anyone's courage. The ice talked the whole way, lo
 
 On the ice, Mike used his name for her and Fo used hers, and the dog answered to both, which was right. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
 
-Then, a hundred yards out, the dog stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She put her telescope on the ice past the dog and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
+Then, a hundred yards out, the dog stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She concentrated her lenses into a spyglass on the ice past the dog and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
 
 "She's right," Fo said. "There's the long way, and there's the wrong way, and it turns out those are the same road." They cut east along the seam until the dog's tail came up again, then turned back toward the far bank. Somewhere behind them the seam groaned and settled, the river closing the argument.
 
