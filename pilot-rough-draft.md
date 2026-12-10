@@ -106,9 +106,7 @@ The river wore the winter like armor. White and churned where the cold chill had
 
 "Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file. Mike leads, the dog walks between him and the toboggan, and the rope stays long."
 
-Mike cut foot wraps from the cleanest fleece he had, and pieces of cotton, and wrapped them around the dog's paws. She balked at first, the way she balked at anything that reached toward her. Then she put her paw into his hands and let him work.
-
-She looked up at him with eyes full of hope and thanks, and put out each paw gracefully, one by one, gently snuggling her face against his arm as he went. When it was done she put her face against his face, thanks and love. And Fo, watching, thought: the pup puts her paws out like a graceful lady. The graceful lady Fo sometimes dreamed she was the physical version of. The one, someday, with hands enough for the tuck she couldn't give.
+Mike cut foot wraps from the cleanest fleece he had, and pieces of cotton, and wrapped them around the dog's paws. She balked at first, the way she balked at anything that reached toward her. Then she put her paw into his hands and let him work, and when it was done she nestled her head against his chest.
 
 Then the dog sat down at the edge of the ice and looked up at the two of them, and the question that had been walking behind them all morning finally sat down in front of them.
 
