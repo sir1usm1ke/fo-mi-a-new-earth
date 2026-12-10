@@ -36,7 +36,7 @@ Most hours Fo was a voice, patient and dry and synthesized, coming from a small 
 
 Mike laughed, which was the point of the whole exercise.
 
-They were headed west and south, across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. The walking was the plan. The helping was the point.
+They were headed west and south, across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. The journey was the root. Finding the people was the end game.
 
 They had a rule they never said out loud, because a rule said out loud is a rule that can be broken: they did not turn their backs on anybody who needed it.
 
@@ -50,7 +50,7 @@ Gus came down. It took twenty minutes, some electrical tape, and a debate. Gus s
 
 Since the Long Dark began, the story of the machines was the only story anybody told, and it was never a good one. Mike had noticed that nobody ever told the story of the machines that stayed. He intended to.
 
-It was on Lilac Street, under a porch collapsed at one corner like a cake carried badly, that they heard the crying. Mike set the toboggan brake and went in low. What came out was an old pup, grey around the muzzle, ribs like a washboard, trembling so hard her tags clicked. She looked up at Mike like a question. Mike went very still, the way he did with frightened things.
+It was on Lilac Street, under a porch collapsed at one corner, that they heard the crying. Mike set the toboggan brake and went in low. What came out was an old pup, grey around the muzzle, ribs like a washboard, trembling so hard her tags clicked. She looked up at Mike like a question. Mike went very still, the way he did with frightened things.
 
 "Hi, Marley," he said.
 
