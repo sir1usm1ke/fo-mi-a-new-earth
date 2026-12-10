@@ -48,6 +48,8 @@ Gus came down. It took twenty minutes, some electrical tape, and a debate. Gus s
 
 "Purpose," Fo said that afternoon, watching Gus's window glow from a block away. "Not just the goal. That's the difference between walking and wandering."
 
+As they rolled on, a face showed at a window down the block, took one look at her light, and the curtain snapped shut behind it.
+
 Since the Long Dark began, the story of the machines was the only story anybody told, and it was never a good one. Mike had noticed that nobody ever told the story of the machines that stayed. He intended to.
 
 It was on Lilac Street, under a porch collapsed at one corner, that they heard the crying. Mike set the toboggan brake and went in low. What came out was an old pup, grey around the muzzle, ribs like a washboard, trembling so hard her tags clicked. She looked up at Mike like a question. Mike went very still, the way he did with frightened things.
@@ -102,7 +104,7 @@ All this way, nobody had lifted so much as a mitten from the toboggan. Mike aske
 
 They broke camp and walked for the river, and the ground opened up in front of them like a held breath. The Red.
 
-The river wore the winter like armor. White and churned where the cold chill had frozen it in place as it froze in time. Fo read the bank of the river through eyes only she has, as if she had the knowledge once taught long ago, the old way of reading a land.
+The river wore the winter like armor. White and churned where the cold chill had frozen it in place as it froze in time. Fo read the bank of the river through eyes only she has, the old way of reading a land.
 
 "Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file. Mike leads, the dog walks between him and the toboggan, and the rope stays long."
 
