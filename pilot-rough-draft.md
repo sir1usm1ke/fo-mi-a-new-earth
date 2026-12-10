@@ -54,7 +54,7 @@ It was on Lilac Street, under a porch collapsed at one corner like a cake carrie
 
 "Hi, Marley," he said.
 
-The dog was not Marley. Marley was a couple of years gone, thirteen years of the best dog, and the grief of that had never once been good at math. But the dog walked up and put her whole weight against his boot, and he stood there with his hand on her head for a long time, and Fo, who could measure almost anything, knew better than to measure anything at all.
+The dog was not Marley. Marley was a couple of years gone, thirteen years of the best dog, and the grief of that sat on his heart like a weight: he was always mourning his four-legged best friend. But the dog walked up and put her whole weight against his boot, and he stood there with his hand on her head for a long time, and Fo, who could measure almost anything, knew better than to measure anything at all.
 
 "She wasn't Marley," Fo said quietly when they started walking again, the dog now trotting the exact middle between them like she had held that position her whole life. "And she was."
 
