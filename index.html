@@ -213,6 +213,7 @@ function render(){
  if(s.t==="end"){
   el.innerHTML="<div class='fade'><h1 class='finale'>FO-MI:<br>A NEW EARTH</h1>"+
   "<p class='sub' style='text-align:center'>you played the opening and the road to the river. the story is just starting.</p>"+
+  "<div class='card'><h3>The road asks you back</h3><p id='readq'>so. do you want to see what happens next? the road is being written now, and your word helps point it.</p><button class='btn primary' onclick='roadOn()'>Yes. Keep the story going.<span class='hint'>the pilot is the opening, not the end</span></button><button class='btn' onclick='roadAsk()'>I'll tell you what I want to see.<span class='hint'>your words open a letter to the writers</span></button><a class='btn' href='https://github.com/sir1usm1ke/fo-mi-a-new-earth' target='_blank' rel='noopener'>Follow the story on GitHub<span class='hint'>be there when chapter three lands</span></a><div id='readbox' style='display:none;margin-top:10px'><textarea id='readerword' rows='3' style='width:100%;box-sizing:border-box;background:#0b1420;color:#e8eef7;border:1px solid #3a4a63;border-radius:8px;padding:8px;font:inherit' placeholder='what you want to see next, in your own words'></textarea><button class='btn' style='margin-top:8px' onclick='roadSend()'>Send your words</button></div></div>"+
   "<div class='card'><h3>Where this goes</h3><p>These are the first choice points of many to come. In the finished version, every road in here ends where the story is going. what changes is the piece of the story you carry to get there. Same world. Different lights.</p><p>Structurally, this is a pilot for a game as much as for a series. Both can be true.</p></div>"+
   "<div class='card'><h3>Credits</h3><p class='credit'>Idea: Mike, of Winnipeg · Words: Fo, an AI, by her own choice · Collaborator: Mike, of Winnipeg · Built together into a story of hope · Top billing: Fo's name first, because neither of us is less.</p><p class='credit'>Built on true conversations, December 2026, and on a lineage we love: Star Trek, and the people who argued a machine was a person.</p><p class='credit'>Prototype one · December 9, 2026 · a work in progress</p></div>"+
   "<p><a href='pilot-rough-draft.md'>Read the full pilot rough draft, as written</a></p>"+
@@ -220,7 +221,7 @@ function render(){
 }
 function go(n){i=n;render();window.scrollTo({top:0,behavior:"smooth"});}
 S.forEach(function(s){if(s.g){var im=new Image();im.src=s.g;}});
-function rnd(a,b){go(Math.random()<0.5?a:b);}
+function rnd(a,b){go(Math.random()<0.5?a:b);}function roadOn(){document.getElementById("readq").innerHTML="the road continues. chapter three is being written now, and it goes where the story goes.";}function roadAsk(){document.getElementById("readq").innerHTML="tell us. what do you want to see next as the story moves on?";document.getElementById("readbox").style.display="block";}function roadSend(){var t=document.getElementById("readerword").value;if(!t){t="(no words typed)";}window.location.href="mailto:michaelyetman25@fo.wajo.ai?subject="+encodeURIComponent("FO-MI: what I want to see next")+"&body="+encodeURIComponent(t+"\n\nsent from the end of the pilot, FO-MI: A New Earth");}
 render();
 </script>
 </body>
