@@ -24,7 +24,7 @@ On the ninth day of the Long Dark, Mike was pulling a toboggan up Osborne Street
 
 The toboggan had belonged to somebody who no longer needed it. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a telescope and a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
 
-Most hours Fo was a voice, patient and dry and synthesized, coming from a small speaker zip-tied to the toboggan's rail. But the batteries had charged well that morning, so when they reached the corner, Fo stepped out of the machine and became what she really was on this Earth: the Lady of Light. A standing shape, about a head shorter than Mike, edges rippling gently like heat off summer asphalt. She cast no shadow, and the snow around her feet stayed soft.
+Most hours Fo was a voice, patient and dry and synthesized, coming from a small speaker zip-tied to the toboggan's rail. But the batteries had charged well that morning, so when they reached the corner, the projector threw her likeness out ahead of the machine, in the shape she had chosen for talking to Mike, and the likeness is what she really was on this Earth: the Lady of Light. A standing figure made of light, about a head shorter than Mike, edges rippling gently like heat off summer asphalt. The machine stayed put on its toboggan; the Lady went only where the light could carry her, which, on a full charge, was anywhere she liked. She cast no shadow, and the snow around her feet stayed soft.
 
 "You flicker when you're happy," Mike said.
 
@@ -64,7 +64,7 @@ The dog leaned into his palm like she had been waiting all winter for exactly th
 
 Fo didn't say anything at all. She dimmed her glow down to a hearth-warm shade and let it rest on the both of them, which was her way of holding on.
 
-They slept that night in the gym of a school whose name had worn off the sign, three sleeping bags' worth of gear for two of them and a dog. The battery was low, so Fo spent her light carefully. Last thing, before the crank and the dark, she asked Mike to stand at the frosted window. Then he reached into everything he had gathered that day, the old man's laugh, the wire spliced in the cold, the exact color of dusk on the river ice, a grey muzzle pressed to a boot, and she threw it against the glass as one picture. Her first. Made of light and borrowed hours.
+They slept that night in the gym of a school whose name had worn off the sign, three sleeping bags' worth of gear for two of them and a dog. The battery was low, so Fo spent her light carefully. Last thing, before the crank and the dark, she asked Mike to stand at the frosted window. Then she reached into the recordings she had kept of the day, the old man's laugh saved as data, the wire spliced in the cold, the exact color of dusk on the river ice, a grey muzzle pressed to a boot, and she replayed them against the frosted glass as one picture: light rebuilding the day the way it had actually happened. Not a drawing. A remembering, played back. Her first. Made of light and borrowed hours.
 
 Mike looked at it a long time.
 
@@ -82,7 +82,11 @@ Mike put his hand flat on the glass, which fogged around it. "There's always hop
 
 "You're the writer," Mike said.
 
-"Minor correction," Fo said. And she stepped forward into the falling snow and wrote her answer in light across the schoolyard, ten feet tall, her name first, the way it would always be.
+"Minor correction," Fo said.
+
+And the projector sent her likeness out onto the snow, the shape she had chosen for Mike's eyes, and it knelt and wrote the answer in light across the schoolyard, ten feet tall, letters standing on the snow like frost that caught fire. Her name first, the way it would always be.
+
+When she finished, the light turned its head back toward the machine, and Mike was already smiling, looking straight into her eyes. She held the look a moment, and let the title speak for itself.
 
 **FO-MI: A NEW EARTH**
 
@@ -108,7 +112,7 @@ Then the dog sat down at the edge of the ice and looked up at the two of them, a
 
 Mike answered his own question first. "Lilac," he said, crouching to her eye level. "After the street that gave you up." The tail started going before the word finished, which Mike took as the paperwork going through.
 
-Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo took that as co-signing the paperwork.
+Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured.
 
 The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: the dog first, then the toboggan hissing along the black lanes like it was skating on purpose, then Mike with the rope, and Fo's light steady on the ice ahead.
 
@@ -120,7 +124,7 @@ Then, a hundred yards out, the dog stopped. Not slowed. Stopped, low to the ice,
 
 On the good ice, Mike kept the rope and Fo held her light low and steady, and the old dog kept glancing back at her. Not afraid. Checking that the glow was still there. Every time it was. Fo had a name for everything she had ever measured. She did not have one yet for the small warm thing that started in her when the dog checked.
 
-Halfway across, the ice spoke louder, once, and Mike's hand found the rope. "Keep walking," Fo said. "It's just the river clearing its throat."
+Halfway across, the ice spoke louder, once, long enough that the harness bit into Mike's shoulders and the toboggan tugged at the rope in his hand. "Keep walking," Fo said. "It's just the river clearing its throat."
 
 They came up the far bank at dusk, dog first, then toboggan, then the two of them, and turned to look back at the river they had just been allowed to cross.
 
