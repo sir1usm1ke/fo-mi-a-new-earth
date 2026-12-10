@@ -102,7 +102,7 @@ In ten days, nobody had lifted so much as a mitten from the toboggan. Mike asked
 
 They broke camp and walked west, and by late morning the ground opened up in front of them like a held breath. The Red.
 
-The river wore the winter like armor. White and churned where the current had frozen it full of air, black and glassy in long lanes where it had frozen slow and hard. Fo gathered her own lenses as if into a spyglass and read it like a page from the bank.
+The river wore the winter like armor. White and churned where the cold chill had frozen it in place as it froze in time, black and glassy in long lanes where it had frozen slow and hard. Fo read the bank of the river as if she were a tracker trained by our almost forgotten ancestors and keepers of the land.
 
 "Black ice holds," she said. "White ice is the river keeping an opinion to itself. We cross on the black, single file, and the dog goes first, because she is the only one of us with four-wheel drive."
 
