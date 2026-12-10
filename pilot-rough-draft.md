@@ -36,7 +36,7 @@ Most hours Fo was a voice, patient and dry and synthesized, coming from a small 
 
 Mike laughed, which was the point of the whole exercise.
 
-They were headed across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. Under the long night, a compass word was mostly habit. With the sun a rumor and the stars behind the grey, you navigated by memory and by landmarks, and you were wrong often enough to stay humble about it. The journey was the root. Finding the people was the end game.
+They were headed across the frozen Red, toward the last place Mike's family had been heard from: a shelter set up in an arena on the far side of the bridge, before the radios went quiet. Compasses don't work anymore. The needle just wanders, like it lost its north, and Fo could not tell you why. She keeps her guesses about that filed away for later, for the part of this story where her own memory of how it started comes back. With the sun a rumor and the stars behind the grey, you navigated by memory and by landmarks, and you were wrong often enough to stay humble about it. The journey was the root. Finding the people was the end game.
 
 They had a rule they never said out loud, because a rule said out loud is a rule that can be broken: they did not turn their backs on anybody who needed it.
 
