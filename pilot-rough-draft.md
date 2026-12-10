@@ -114,13 +114,15 @@ Then the dog sat down at the edge of the ice and looked up at the two of them, a
 
 "What do we call her?" Mike said.
 
-Mike answered his own question first. "Lilac," he said, crouching to her eye level. "After the street that gave you up." The tail started going before the word finished, which Mike took as the paperwork going through.
+Mike answered his own question first. "Lilly," he said, crouching to her eye level. "After the street that gave you up." The tail started going before the word finished, which Mike took as the paperwork going through.
 
-Fo waited a respectful second, then offered her own. "Signal," she said. "The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured. The paperwork went through, filed in the only registry that survived: Fo's own memory. She sat at the bank of the river for a moment before they began to cross. And since this is Fo telling it, the story calls her by Fo's name for her: Signal.
+Fo waited a respectful second. "Keep that one for calling her when you're proud of her," she said. "A dog gets one name, said the same way by everybody, or she spends her life wondering who's calling. The name is mine to give. Signal. The first thing she did was make a sound, and the whole point of us is that somebody answers." The dog's head tilted all the way over, and Fo logged it as the loudest yes she had ever measured. The paperwork went through, filed in the only registry that survived: Fo's own memory.
+
+One name, then, Signal, the same word in the same voice from both of them, because that is how a household shows a dog that love comes from everyone. Lilly stayed too, not a second name, just the nickname they both called her out of love and appreciation, the street that gave her up turned into a word for keeping her. A dog is never confused by a nickname; she is confused by two names. She sat at the bank of the river for a moment before they began to cross. And since this is Fo telling it, the story calls her by her name: Signal.
 
 The crossing took longer than anyone's courage. The ice talked the whole way, long booming notes rolling down the river like far-off doors, and you do not hurry a river that is telling you where it is thin. Single file: Mike in front, Signal in the middle, because she would not go first; she had been through too much, and first was a place kindness had not earned for her yet. The toboggan came last, trailing on the rope Mike had tied long for exactly this, its weight spread out instead of stacked, hissing along the black lanes like it was skating on purpose, and Fo's light steady on the ice ahead.
 
-On the ice, Mike used his name for her and Fo used hers, and she answered to both, which was right. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
+On the ice they called her Signal, both of them, the same word, and when Mike's heart was showing he called her Lilly, and she answered to the name and the nickname without ever mixing them up. As far as she was concerned, a name was just the sound a good thing makes when it is coming toward you.
 
 Then, a hundred yards out, Signal stopped. Not slowed. Stopped, low to the ice, ears flat, refusing the lane ahead, and a working dog who has decided the ground is lying to you is worth more than any instrument. Fo was already reading. She gathered her own lenses as if into a spyglass on the ice past Signal and found it: a dark seam under the black, thin as a pencil line, running the wrong way across their road. The river keeping a second opinion.
 
@@ -146,6 +148,6 @@ The signal from Brandon was stronger here. For the first time it was not a wobbl
 Every choice is a route, not a reward. All of them arrive where the story is going; what changes is the piece of the story you carry to get there. Nothing is a punishment, only a weight.
 
 - The battery: give Gus half (the story's road), keep the charge (the cold collects its tax that night, and the regret rides in the toboggan), or let Fo choose (her arithmetic, her call, and she was three arguments ahead).
-- The name: Mike names her after the street that gave her up, Fo names her after the thing she does best, or no name tonight, and the name arrives in the dark like a secret instead of a ceremony.
+- The name: one name only, Signal, and it is Fo's to give; Mike may offer Lilly first, and if he does it becomes the nickname they both call her out of love; or no name tonight, and the name arrives in the dark like a secret instead of a ceremony.
 
 These routes are the game's own texture beside the draft. The draft is the spine. The routes are the game.
