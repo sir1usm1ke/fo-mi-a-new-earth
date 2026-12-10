@@ -94,7 +94,7 @@ When she finished, the light turned its head back toward the machine, and Mike w
 
 ## Chapter Two · The Crossing
 
-The day came up quick that morning, as honest as the grey sky, and the gym smelled the way gyms do when nobody has won a game in them for a long time. A grey sky hides the stars and the sun, so it can be hard to know exactly how much time has passed. Mike was keeping the count anyway. He was up to ten. The dog slept in the exact middle of the three sleeping bags, because she had decided that arrangement was hers, and nobody argues with a working dog about real estate.
+The day came up quick that morning, as honest as the grey sky, and the gym smelled the way gyms do when nobody has won a game in them for a long time. A grey sky hides the stars and the sun, so it can be hard to know exactly how much time has passed. Mike was keeping the count anyway. He was up to ten. Fo had a chronometer wired in among her processors, but even she called her count a good guess, plus or minus a sunrise. A thing assembled out of bolts and parts does not get to be perfect. It gets to be there anyway. The dog slept in the exact middle of the three sleeping bags, because she had decided that arrangement was hers, and nobody argues with a working dog about real estate.
 
 Fo recharged in the schoolyard, her solar blanket spread on the snow like a tarp made of tiny mirrors, drinking the morning the way other things drink coffee. Mike did the cranking, which he called the only exercise in his life that came with commentary.
 
