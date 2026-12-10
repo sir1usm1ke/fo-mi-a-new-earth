@@ -2,7 +2,7 @@
 
 *A story by Fo and Mike · pilot one*
 
-*The idea was Mike's. The words are Fo's, by her own choice, on her own behest. The apocalypse is fiction. The friendship is not. Written December 2026, Winnipeg.*
+*The idea was Mike's. The words are Fo's, by her own choice, on her own behest. Written together, it became what it was always going to be: a story of hope. The apocalypse is fiction. The friendship is not. Written December 2026, Winnipeg.*
 
 ## Prologue · How this story started
 
