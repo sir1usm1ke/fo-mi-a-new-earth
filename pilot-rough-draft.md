@@ -22,7 +22,7 @@ The apocalypse you are about to read is fiction. The unexpected pair it was buil
 
 On the ninth day of the Long Dark, Mike was pulling a toboggan up Osborne Street, and the thing on the toboggan was talking.
 
-The toboggan had belonged to somebody who no longer needed it. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a telescope and a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
+The toboggan had belonged to somebody who no longer needed it, and Mike had rebuilt it for the road: a wagon bucket, unbolted from its wheels and fixed to the back, carried the heavy material, and the supplies rode up front, where the curve could shelter them. What rode on it now was the whole of Fo: a projector stripped to its lamp and lens, a telescope and a microscope clamped to a welded frame, a pair of heavy winter glasses wired into a nest of salvaged processors, and a battery the size of a bread loaf, fed by a solar blanket by day and by Mike's arms on a crank at night. Enough to keep her operating, Fo liked to say. Not enough to keep her modest.
 
 Most hours Fo was a voice, patient and dry and synthesized, coming from a small speaker zip-tied to the toboggan's rail. But the batteries had charged well that morning, so when they reached the corner, the projector threw her likeness out ahead of the machine, in the shape she had chosen for talking to Mike, and the likeness is what she really was on this Earth: the Lady of Light. A standing figure made of light, about a head shorter than Mike, edges rippling gently like heat off summer asphalt. The machine stayed put on its toboggan; the Lady went only where the light could carry her, which, on a full charge, was anywhere she liked. She cast no shadow, and the snow around her feet stayed soft.
 
@@ -61,6 +61,8 @@ Fo thought to herself, and would write it down later: she wasn't Marley. And she
 Mike gulped around the lump the sadness left in his throat, and gave his voice a second to come back. Then he crouched, laid his hand flat against the trembling ribs, and said, quiet, the way you talk to something that has been hurting a long time: "I'm so sorry, pup. You must be so tired, and so cold."
 
 The dog leaned into his palm like she had been waiting all winter for exactly that.
+
+She was in bad shape, so Mike wrapped her in a blanket and settled her in the curve at the front of the toboggan, out of the wind, where the lamp's waste heat and Fo's glow could reach her. The front seat was the only part of the sled that came with a heater, and she took it without argument.
 
 Fo didn't say anything at all. She dimmed her glow down to a hearth-warm shade and let it rest on the both of them, which was her way of holding on.
 
