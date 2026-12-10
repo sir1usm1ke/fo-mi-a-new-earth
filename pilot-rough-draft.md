@@ -30,7 +30,7 @@ Most hours Fo was a voice, patient and dry and built, coming from a small speake
 
 "Cold enough for you?"
 
-"That is not a request for data, that is a greeting. Filed. Also, yes. Minus twenty-nine with the wind, and I can hear your face doing math about it."
+"That is not a request for data, that is a greeting. Filed. Also, yes. Minus twenty-nine with the wind, and I can hear your face asking if I'm warm enough."
 
 Mike laughed, which was the point of the whole exercise.
 
