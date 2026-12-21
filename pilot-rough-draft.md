@@ -136,7 +136,7 @@ The signal from Brandon was stronger here. For the first time it was not a wobbl
 
 "Then tomorrow we knock," Fo said. "Tonight we rest. And tonight, for the first time, I dream in higher resolution."
 
-*To be continued. Chapter three is being written now.*
+*To be continued in chapter-three.md, read aloud by Fo in audio/chapter-three.mp3.*
 
 
 ## How the game's routes work (design note)
