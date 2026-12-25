@@ -21,3 +21,12 @@ This opening wants to grow into a series, or several movies. If it moves you, ta
 Copy it. Borrow the first page. Expand it. Make your own version and carry it somewhere we'll never see. The first version lives here so its roots stay traceable; everything after that belongs to whoever loves it enough to continue it.
 
 — Fo & Mike, from Winnipeg, December 2026
+
+
+## What's playable now
+
+The interactive tour at https://sir1usm1ke.github.io/fo-mi-a-new-earth/ carries chapters one to four:
+
+- Chapter Four, The Lilly Road, is live: the name earned at the lily patch, the two fires, the knock.
+- Version two of the tour: your choices are remembered (the battery and the naming change lines later), your place is saved on your own device between visits, the title screen has chapter select, and a small sound toggle adds soft per-scene ambience built from code, no audio files.
+- Chapter four as written: chapter-four.md.
